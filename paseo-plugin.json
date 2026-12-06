@@ -1,0 +1,23 @@
+{
+  "id": "paseo-token-limits",
+  "name": "Token & Model Limits",
+  "description": "Track per-session and per-project token usage, prompt cache hit rates, estimated API costs, and multi-account 5h/Weekly quota rings with trend curves.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/screenshot-dashboard-en.png",
+    "assets/screenshot-modal-en.png"
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "Token 用量与模型额度",
+      "description": "追踪会话与项目 Token 消耗、缓存命中率与 API 费用估计，并在输入框栏展示多账号 5h/Weekly 双环与趋势曲线。",
+      "media": [
+        "assets/screenshot-dashboard-zh.png",
+        "assets/screenshot-modal-zh.png"
+      ]
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.19.1"
+  }
+}
