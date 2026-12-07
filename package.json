@@ -2,7 +2,7 @@
   "name": "paseo-token-limits",
   "description": "Track per-session and per-project token usage, prompt cache hit rates, estimated API costs, and multi-account 5h/Weekly quota rings with trend curves.",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "repository": {
     "type": "git",

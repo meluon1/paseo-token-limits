@@ -1,4 +1,3 @@
-import type { PaseoApi } from "@getpaseo/client";
 import type { PluginServerContext } from "@getpaseo/plugin/server";
 import {
   getCurvesRpc,
@@ -10,6 +9,7 @@ import {
 import { UsageHistoryStore } from "./server/history";
 import { TokenLedger } from "./server/ledger";
 import { ProviderLimitsService } from "./server/limits";
+import type { PaseoApi } from "./server/types";
 
 export default function contribute(server: PluginServerContext) {
   const history = new UsageHistoryStore();

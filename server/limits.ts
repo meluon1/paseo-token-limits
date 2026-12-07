@@ -1,6 +1,6 @@
-import type { PaseoApi } from "@getpaseo/client";
 import type { ProviderLimitReport } from "../shared/contracts";
 import { resolveAccountAccentColor } from "./account-colors";
+import type { PaseoApi } from "./types";
 
 interface CachedLimits {
   readonly fetchedAt: string;

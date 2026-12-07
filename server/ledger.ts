@@ -2,12 +2,6 @@ import { randomUUID } from "node:crypto";
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import path from "node:path";
-import type {
-  PaseoAgent,
-  PaseoApi,
-  PaseoProject,
-  PaseoWorkspace,
-} from "@getpaseo/client";
 import { z } from "zod";
 import type {
   ProjectTokenUsage,
@@ -16,6 +10,7 @@ import type {
 } from "../shared/contracts";
 import { estimateApiCostUsd } from "../shared/pricing";
 import type { UsageHistoryStore } from "./history";
+import type { PaseoAgent, PaseoApi, PaseoProject, PaseoWorkspace } from "./types";
 
 const persistedSessionSchema = z.object({
   agentId: z.string(),
